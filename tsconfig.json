@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    // Đường dẫn file gốc và nơi xuất ra
+    "rootDir": "./",
+    "outDir": "./dist",
+
+    // Cài đặt môi trường cho trình duyệt
+    "module": "esnext",     // ES module để browser hiểu
+    "target": "es6",        // Hỗ trợ import/export hiện đại
+    "lib": ["es6", "dom"],  // Thêm DOM API để code tương tác với trình duyệt
+    "types": [],
+
+    // Xuất file hỗ trợ
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Tùy chọn kiểm tra chặt chẽ
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Khuyến nghị
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "include": [
+    "bai1/**/*",
+    "bai2/**/*",
+    "bai3/**/*",
+    "bai4/**/*",
+    "bai5/**/*",
+    "bai6/**/*",
+    "bai7/**/*",
+    "bai8/**/*",
+    "bai9/**/*",
+    "bai10/**/*"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
